@@ -113,3 +113,25 @@ Both figures will be calculated using SQL in Part B and added here to demonstrat
 ## 7. Out of Scope
 
 1. **Real-time dashboard refresh:** The director only needs weekly reporting and cannot take action on daily updates.
+
+2. **Individual customer-level investigation:** The objective is to identify recurring patterns across operational segments rather than investigate every individual late order.
+
+3. **Live rider tracking:** The simulated dataset does not contain rider GPS or movement information, so live rider tracking cannot be analysed.
+
+4. **Actual staffing and rider cost optimisation:** The dataset does not contain salary, rider availability or staffing cost information. Therefore, the project can identify where resources may be needed but cannot calculate an exact staffing budget.
+
+## 8. Project Scope Summary
+
+This project will analyse four weeks of simulated Blinkit order data from Mumbai and Bengaluru, covering 5 October 2026 to 1 November 2026.
+
+The analysis will:
+
+- Measure overall delivery compliance against the 10-minute SLA.
+- Compare compliance across cities and dark-store clusters.
+- Identify the weakest cluster and hour-band combinations.
+- Analyse category-level delivery performance.
+- Examine daily compliance trends.
+- Calculate statistical measures for the three worst-performing segments.
+- Provide dashboard specifications and operational recommendations.
+
+The final goal is to help the regional operations director make evidence-based decisions and work towards achieving at least 80% delivery compliance in every cluster and hour band.
